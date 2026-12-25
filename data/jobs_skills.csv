@@ -1,0 +1,29 @@
+skills,job_role
+"python, sql, pandas, numpy, power bi, excel",Data Analyst
+"python, sql, tableau, data visualization, statistics, excel",Data Analyst
+"sql, excel, power bi, reporting, dashboards, data cleaning",Data Analyst
+"python, pandas, sql, exploratory data analysis, excel",Data Analyst
+"python, machine learning, deep learning, pytorch, tensorflow",ML Engineer
+"python, scikit-learn, deep learning, docker, mlops, sql",ML Engineer
+"python, machine learning, nlp, transformers, pytorch, git",ML Engineer
+"python, computer vision, opencv, tensorflow, deep learning",ML Engineer
+"python, scikit-learn, pandas, statistics, nlp, sql",Data Scientist
+"python, machine learning, statistics, pandas, numpy, matplotlib",Data Scientist
+"python, r, statistics, hypothesis testing, machine learning, sql",Data Scientist
+"python, pandas, scikit-learn, feature engineering, xgboost",Data Scientist
+"javascript, angular, node.js, express.js, mongodb, rest api",Full Stack Developer
+"html, css, javascript, react, node.js, mongodb, git",Full Stack Developer
+"typescript, angular, node.js, sql, rest api, docker",Full Stack Developer
+"javascript, react, express.js, postgresql, rest api, git",Full Stack Developer
+"java, spring boot, sql, microservices, rest api, maven",Backend Developer
+"python, fastapi, django, sql, postgresql, rest api, docker",Backend Developer
+"node.js, express.js, mongodb, jwt, rest api, authentication",Backend Developer
+"java, spring boot, mysql, hibernate, rest api, git",Backend Developer
+"html, css, javascript, react, typescript, tailwind",Frontend Developer
+"html, css, javascript, angular, typescript, responsive design",Frontend Developer
+"javascript, react, redux, html, css, rest api, git",Frontend Developer
+"html, css, bootstrap, angular, javascript, ui design",Frontend Developer
+"python, llm, rag, langchain, vector database, fastapi",AI Engineer
+"python, generative ai, openai api, prompt engineering, langchain, git",AI Engineer
+"python, deep learning, transformers, hugging face, llm, docker",AI Engineer
+"python, rag, embeddings, pinecone, fastapi, nlp",AI Engineer
